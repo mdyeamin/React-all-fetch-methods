@@ -11,9 +11,9 @@ const Users = ({ fetchUsers }) => {
 
         }
         }>
-     <h1>Users : {loadUser.length}</h1>
+     <h1>Users : {loadUser.length} but shoed {loadUser.slice(5).length}</h1>
         {loadUser.slice(5).map((user) => (
-          <h3>{user.name}</h3>)
+          <h3 key={user.id}> {  user.name}</h3>)
         )}
       
     </div>

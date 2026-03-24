@@ -2,7 +2,6 @@ import { use } from "react";
 
 const Friends = ({friendsPromise}) => {
     const friends = use(friendsPromise)
-    console.log(friends);
     
     return (
         <div style={

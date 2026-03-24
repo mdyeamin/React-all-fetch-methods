@@ -1,4 +1,4 @@
-import React, { use } from "react";
+import { use } from "react";
 import Comment from "./Comment";
 
 const Comments = ({commentsPromise}) => {
@@ -14,7 +14,7 @@ const Comments = ({commentsPromise}) => {
     >
       <h1>Comment: {comments.length} but showed {comments.slice(50,55).length}</h1>
       {
-        comments.slice(50,55).map(comment=>(<Comment comment={comment}/>))
+        comments.slice(50,55).map(comment=>(<Comment key={comment.id} comment={comment}/>))
       }
     </div>
   );

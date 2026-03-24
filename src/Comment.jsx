@@ -1,5 +1,5 @@
 const Comment = ({ comment }) => {
-  console.log(comment);
+//   console.log(comment);
 
   const { name, body, email } = comment;
   return (

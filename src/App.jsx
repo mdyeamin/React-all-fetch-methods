@@ -3,6 +3,7 @@ import "./App.css";
 import Users from "./Users";
 import Friends from "./Friends";
 import Comments from "./Comments";
+import Albums from "./Albums";
 
 const fetchUsers = fetch("https://jsonplaceholder.typicode.com/users").then(
   (res) => res.json(),
@@ -21,7 +22,7 @@ const fetchComments = async () => {
 
 function App() {
   const friendsPromise = fetchFriends();
-  const commentsPromise = fetchComments()
+  const commentsPromise = fetchComments();
   return (
     <>
       <Suspense fallback={<h3>Loading Users...</h3>}>
@@ -31,8 +32,9 @@ function App() {
         <Friends friendsPromise={friendsPromise} />
       </Suspense>
       <Suspense fallback={<h3>Comments are coming...</h3>}>
-        <Comments commentsPromise={commentsPromise}/>
+        <Comments commentsPromise={commentsPromise} />
       </Suspense>
+      <Albums />
       <section id="center"></section>
     </>
   );
